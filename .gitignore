@@ -1,0 +1,5 @@
+/server
+/out
+*.test
+*.out
+.DS_Store
